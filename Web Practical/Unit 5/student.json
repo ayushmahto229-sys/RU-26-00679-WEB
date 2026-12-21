@@ -1,0 +1,61 @@
+{
+  "name": "Ayush Kumar",
+  "role": "CSE AI & ML Student",
+  "academicYear": "01",
+  "status": "Active",
+  "description": "Building a strong foundation in technology, programming and intelligent systems.",
+  "about": "I am a first-year B.Tech student specializing in Computer Science Engineering with Artificial Intelligence and Machine Learning. I am driven by curiosity and focused on developing strong problem-solving skills, understanding modern technologies and creating useful digital experiences.",
+  "email": "ayushkumar@example.com",
+  "github": "https://github.com/",
+  "linkedin": "https://www.linkedin.com/in/ayush-kumar-99b11942a",
+  "currentFocus": [
+    "HTML & CSS",
+    "JavaScript",
+    "Python",
+    "Artificial Intelligence",
+    "Machine Learning"
+  ],
+  "education": [
+    {
+      "year": "2025 - Present",
+      "title": "Bachelor of Technology",
+      "description": "Computer Science Engineering — Artificial Intelligence & Machine Learning"
+    },
+    {
+      "year": "Senior Secondary",
+      "title": "Higher Secondary Education",
+      "description": "Science stream with a focus on mathematics and computer fundamentals"
+    },
+    {
+      "year": "Secondary",
+      "title": "Secondary Education",
+      "description": "Built a strong academic foundation in science, mathematics and analytical thinking"
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML",
+      "description": "Semantic structure and accessible web pages"
+    },
+    {
+      "name": "CSS",
+      "description": "Responsive layouts and modern interface design"
+    },
+    {
+      "name": "JavaScript",
+      "description": "Interactive behavior and DOM-based applications"
+    },
+    {
+      "name": "Python",
+      "description": "Programming fundamentals and problem solving"
+    },
+    {
+      "name": "Artificial Intelligence",
+      "description": "Exploring intelligent systems and AI concepts"
+    },
+    {
+      "name": "Machine Learning",
+      "description": "Learning data-driven models and core workflows"
+    }
+  ]
+}

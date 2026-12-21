@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HTML5 event registration form - Unit 2 practical -->
+    <main class="registration-card">
+        <header class="card-header">
+            <span class="event-tag">College Event 2026</span>
+            <h1>Tech Innovation Summit</h1>
+            <p>
+                Join us for an inspiring day of technology, creativity, and innovation.
+                Register below to participate in workshops, competitions, and project showcases.
+            </p>
+        </header>
+
+        <form action="#" method="post">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="participant-name">Participant Name</label>
+                    <input
+                        type="text"
+                        id="participant-name"
+                        name="participantName"
+                        placeholder="Enter your full name"
+                        required
+                        autocomplete="name"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required
+                        autocomplete="email"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="10-digit phone number"
+                        pattern="[0-9]{10}"
+                        maxlength="10"
+                        required
+                        autocomplete="tel"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" name="dateOfBirth" required>
+                </div>
+
+                <fieldset class="form-group full">
+                    <legend>Event Category</legend>
+                    <div class="radio-options">
+                        <label>
+                            <input type="radio" name="category" value="workshop" required>
+                            Workshop
+                        </label>
+                        <label>
+                            <input type="radio" name="category" value="competition">
+                            Competition
+                        </label>
+                        <label>
+                            <input type="radio" name="category" value="showcase">
+                            Project Showcase
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group full">
+                    <label for="department">Department / Branch</label>
+                    <select id="department" name="department" required>
+                        <option value="" selected disabled>Select your department</option>
+                        <option value="cse-ai-ml">CSE - AI &amp; ML</option>
+                        <option value="cse">Computer Science Engineering</option>
+                        <option value="it">Information Technology</option>
+                        <option value="ece">Electronics &amp; Communication</option>
+                        <option value="mechanical">Mechanical Engineering</option>
+                        <option value="civil">Civil Engineering</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="terms full">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">
+                        I accept the event terms and conditions and agree to follow all event rules.
+                    </label>
+                </div>
+
+                <div class="actions">
+                    <button type="reset" class="reset-btn">Reset</button>
+                    <button type="submit" class="submit-btn">Submit Registration</button>
+                </div>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

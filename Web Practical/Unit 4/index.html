@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Interactive Simple Calculator - Unit 4 practical -->
+    <main class="calculator" aria-label="Simple calculator">
+        <header class="calculator-header">
+            <div>
+                <p class="eyebrow">JS LAB</p>
+                <h1>Calculator</h1>
+            </div>
+            <div class="status" id="status">
+                <span></span>
+                Ready
+            </div>
+        </header>
+
+        <section class="display" aria-live="polite">
+            <span class="display-label">Result</span>
+            <output id="result">0</output>
+        </section>
+
+        <section class="input-grid">
+            <label>
+                <span>First number</span>
+                <input type="number" id="numberOne" placeholder="Enter number" step="any">
+            </label>
+
+            <label>
+                <span>Second number</span>
+                <input type="number" id="numberTwo" placeholder="Enter number" step="any">
+            </label>
+        </section>
+
+        <section class="operation-grid" aria-label="Arithmetic operations">
+            <button type="button" class="operation-btn" data-operation="add">
+                <span class="symbol">+</span>
+                <span>Add</span>
+            </button>
+            <button type="button" class="operation-btn" data-operation="subtract">
+                <span class="symbol">−</span>
+                <span>Subtract</span>
+            </button>
+            <button type="button" class="operation-btn" data-operation="multiply">
+                <span class="symbol">×</span>
+                <span>Multiply</span>
+            </button>
+            <button type="button" class="operation-btn" data-operation="divide">
+                <span class="symbol">÷</span>
+                <span>Divide</span>
+            </button>
+        </section>
+
+        <button type="button" class="clear-btn" id="clearBtn">Clear Values</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

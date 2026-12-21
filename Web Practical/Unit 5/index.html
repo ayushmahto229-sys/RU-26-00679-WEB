@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ayush Kumar - CSE AI and ML student portfolio">
+    <title>Ayush Kumar | Student Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar" id="topbar">
+        <a class="brand" href="#home" aria-label="Go to home">
+            <span class="brand-mark">AK</span>
+            <span>AYUSH.K</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+            <a class="active" href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="connect-btn" href="#contact">Let's Connect <span>↗</span></a>
+    </header>
+
+    <main>
+        <section class="hero section-shell" id="home">
+            <div class="hero-copy reveal">
+                <p class="availability"><span></span> Available for opportunities</p>
+                <p class="eyebrow">HELLO, I'M</p>
+                <h1><span id="studentName">Ayush Kumar</span><span class="yellow-dot">.</span></h1>
+                <p class="role-line">
+                    <span id="studentRole">CSE AI &amp; ML Student</span>
+                    <span class="role-divider"></span>
+                    <span>1st Year</span>
+                </p>
+                <p class="hero-description" id="studentDescription">
+                    Building a strong foundation in technology, programming and intelligent systems.
+                </p>
+                <div class="hero-actions">
+                    <a class="primary-action" href="#education">Explore Profile <span>↓</span></a>
+                    <a class="secondary-action" href="#contact">Get in touch</a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="tech-chip chip-one">AI</div>
+                <div class="tech-chip chip-two">ML</div>
+                <div class="tech-chip chip-three">CSE</div>
+
+                <div class="profile-frame">
+                    <div class="frame-grid"></div>
+                    <img src="../Unit 3/me.jpeg" alt="Portrait of Ayush Kumar">
+                    <div class="profile-status">
+                        <span class="status-dot"></span>
+                        <div>
+                            <small>STUDENT STATUS</small>
+                            <strong id="studentStatus">Active</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="metrics section-shell reveal" aria-label="Student highlights">
+            <article>
+                <strong id="yearMetric">01</strong>
+                <span>Academic year</span>
+            </article>
+            <article>
+                <strong>AI/ML</strong>
+                <span>Specialization</span>
+            </article>
+            <article>
+                <strong id="skillMetric">06+</strong>
+                <span>Technical skills</span>
+            </article>
+            <article>
+                <strong>100%</strong>
+                <span>Learning mindset</span>
+            </article>
+        </section>
+
+        <section class="content-section section-shell" id="about">
+            <div class="section-heading reveal">
+                <p class="section-index">01 / INTRODUCTION</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card reveal">
+                    <p class="card-label">PROFILE OVERVIEW</p>
+                    <h3>Curious mind. Strong foundation. Future-ready thinking.</h3>
+                    <p id="aboutText"></p>
+                </div>
+                <div class="focus-card reveal">
+                    <p class="card-label">CURRENT FOCUS</p>
+                    <ul id="focusList"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section section-shell" id="education">
+            <div class="section-heading reveal">
+                <p class="section-index">02 / JOURNEY</p>
+                <h2>My <span>Education</span></h2>
+            </div>
+            <div class="timeline" id="educationTimeline"></div>
+        </section>
+
+        <section class="content-section section-shell" id="skills">
+            <div class="section-heading reveal">
+                <p class="section-index">03 / CAPABILITIES</p>
+                <h2>Technical <span>Skills</span></h2>
+            </div>
+            <div class="skills-grid" id="skillsGrid"></div>
+        </section>
+
+        <section class="content-section contact-section section-shell" id="contact">
+            <div class="contact-copy reveal">
+                <p class="section-index">04 / CONTACT</p>
+                <h2>Let’s build something <span>impactful.</span></h2>
+                <p>Open to internships, collaborative projects, and opportunities to learn and contribute.</p>
+            </div>
+            <div class="contact-card reveal">
+                <p class="card-label">CONTACT DETAILS</p>
+                <a id="emailLink" href="mailto:ayushkumar@example.com">
+                    <small>Email</small>
+                    <strong id="emailText">ayushkumar@example.com</strong>
+                    <span>↗</span>
+                </a>
+                <a id="githubLink" href="https://github.com/" target="_blank" rel="noopener">
+                    <small>GitHub</small>
+                    <strong>View Profile</strong>
+                    <span>↗</span>
+                </a>
+                <a id="linkedinLink" href="https://www.linkedin.com/in/ayush-kumar-99b11942a" target="_blank" rel="noopener">
+                    <small>LinkedIn</small>
+                    <strong>View Profile</strong>
+                    <span>↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer section-shell">
+        <p>© <span id="currentYear"></span> Ayush Kumar</p>
+        <p>Designed with purpose <span class="footer-dot"></span> Built for the future</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
