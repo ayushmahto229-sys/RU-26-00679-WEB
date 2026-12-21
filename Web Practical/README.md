@@ -5,7 +5,7 @@
 
 ## Unit 1 - HTML Fundamentals
 
-Unit 1 में HTML के basic concepts और personal profile webpage बनाया गया है।
+This unit covers basic HTML concepts and includes a personal profile webpage.
 
 - HTML document structure
 - Page title and main heading
@@ -18,7 +18,7 @@ Unit 1 में HTML के basic concepts और personal profile webpage ब�
 
 ## Unit 2 - HTML5 Web Page Development
 
-Unit 2 में college event registration page बनाया गया है।
+This unit includes a college event registration page.
 
 - HTML5 form structure
 - Participant name, email, phone and date fields
@@ -33,7 +33,7 @@ Unit 2 में college event registration page बनाया गया ह�
 
 ## Unit 3 - CSS Box Model and Responsive Layout
 
-Unit 3 में responsive student information card बनाया गया है।
+This unit includes a responsive student information card.
 
 - Student photograph and profile details
 - CSS box model
@@ -47,7 +47,7 @@ Unit 3 में responsive student information card बनाया गया �
 
 ## Unit 4 - JavaScript Fundamentals
 
-Unit 4 में interactive simple calculator बनाया गया है।
+This unit includes an interactive simple calculator.
 
 - Two number input fields
 - Addition, subtraction, multiplication and division
@@ -61,7 +61,7 @@ Unit 4 में interactive simple calculator बनाया गया है�
 
 ## Unit 5 - Web Hosting and Deployment
 
-Unit 5 में personal portfolio website बनाया गया है।
+This unit includes a personal portfolio website.
 
 - Modern storm gray, pale sky and sun yellow theme
 - Glassmorphism navigation bar
